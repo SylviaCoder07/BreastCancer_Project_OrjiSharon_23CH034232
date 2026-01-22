@@ -1,0 +1,6 @@
+Name: Orji Sharon Nkirukamma
+Matric Number: 23CH034232
+Machine Learning Algorithm Used: Logistic Regression
+Model persistence method used: Joblib
+Live URL of the hosted application: https://your-app-name.onrender.com
+GitHub repository link: https://github.com/yourusername/BreastCancer_Project_yourName_matricNo
